@@ -1,0 +1,108 @@
+{
+  "pull_requests": [
+    {
+      "repo": "cloud-custodian/cloud-custodian",
+      "number": 11316,
+      "title": "aws - dynamodb-table - add recovery-period to set-continuous-backup",
+      "kind": "feature",
+      "date": "2026-11-06",
+      "state": "merged"
+    },
+    {
+      "repo": "cloud-custodian/cloud-custodian",
+      "number": 11315,
+      "title": "aws - eks - add version-support filter",
+      "kind": "feature",
+      "date": "2026-11-06",
+      "state": "merged"
+    },
+    {
+      "repo": "cloud-custodian/cloud-custodian",
+      "number": 11187,
+      "title": "aws - cloudtrail - skip shadow trails in tag actions",
+      "kind": "fix",
+      "date": "2026-10-06",
+      "state": "merged"
+    },
+    {
+      "repo": "cloud-custodian/cloud-custodian",
+      "number": 11186,
+      "title": "aws - invoke-lambda - fix KeyError when a qualifier is specified",
+      "kind": "fix",
+      "date": "2026-10-06",
+      "state": "merged"
+    },
+    {
+      "repo": "cloud-custodian/cloud-custodian",
+      "number": 11050,
+      "title": "aws - kms, route53 - exclude AWS-managed resources from actions",
+      "kind": "fix",
+      "date": "2026-08-24",
+      "state": "merged"
+    },
+    {
+      "repo": "cloud-custodian/cloud-custodian",
+      "number": 11340,
+      "title": "tools/c7n-org - run - exit non-zero when a worker raises",
+      "kind": "fix",
+      "date": "2026-11-14",
+      "state": "open"
+    },
+    {
+      "repo": "cloud-custodian/cloud-custodian",
+      "number": 11049,
+      "title": "aws - glacier - deprecate tagging on the retired vault tag API",
+      "kind": "fix",
+      "date": "2026-08-24",
+      "state": "open"
+    },
+    {
+      "repo": "cloud-custodian/cloud-custodian",
+      "number": 11048,
+      "title": "aws - asg - fix tag action crash on value-spec tag values",
+      "kind": "fix",
+      "date": "2026-08-24",
+      "state": "closed"
+    },
+    {
+      "repo": "pulumi/pulumi",
+      "number": 25711,
+      "title": "Stop `pulumi install` reporting component providers as exited prematurely",
+      "kind": "fix",
+      "date": "2026-11-14",
+      "state": "open"
+    },
+    {
+      "repo": "microsoft/vscode-css-languageservice",
+      "number": 546,
+      "title": "Keep sibling combinators when a nested selector references `&`",
+      "kind": "fix",
+      "date": "2026-11-14",
+      "state": "open"
+    },
+    {
+      "repo": "bridgecrewio/checkov",
+      "number": 7719,
+      "title": "Keep JSON output structure consistent when no reports are produced",
+      "kind": "fix",
+      "date": "2026-10-04",
+      "state": "open"
+    },
+    {
+      "repo": "bridgecrewio/checkov",
+      "number": 7718,
+      "title": "Add missing GCP resources to the taggable list",
+      "kind": "fix",
+      "date": "2026-10-04",
+      "state": "open"
+    },
+    {
+      "repo": "prowler-cloud/prowler",
+      "number": 12683,
+      "title": "Add cloudwatch_bedrock_runtime_alarms_configured check",
+      "kind": "feature",
+      "date": "2026-09-01",
+      "state": "draft"
+    }
+  ]
+}
