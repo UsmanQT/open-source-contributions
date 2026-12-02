@@ -6,8 +6,8 @@
 
 Cloud governance · Infrastructure as code · Developer tooling
 
-![Merged](https://img.shields.io/badge/merged-5-8250df?style=for-the-badge)
-![In review](https://img.shields.io/badge/in%20review-6-1f883d?style=for-the-badge)
+![Merged](https://img.shields.io/badge/merged-6-8250df?style=for-the-badge)
+![In review](https://img.shields.io/badge/in%20review-4-1f883d?style=for-the-badge)
 ![Projects](https://img.shields.io/badge/projects-7-0969da?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/focus-AWS%20%C2%B7%20Go%20%C2%B7%20Python%20%C2%B7%20TS-f78166?style=for-the-badge)
 
@@ -38,7 +38,7 @@ This repo collects my open-source work in one place. Each entry covers **what** 
 A GitHub Action refreshes this table daily from the GitHub API (`scripts/update_status.py`).
 
 <!-- STATUS:START -->
-**13 pull requests** across **5 projects**: 5 merged · 6 in review · 1 draft · 1 closed
+**13 pull requests** across **5 projects**: 6 merged · 4 in review · 1 draft · 2 closed
 
 | Status | Project | Pull request | Opened |
 |:--|:--|:--|:--|
@@ -47,14 +47,14 @@ A GitHub Action refreshes this table daily from the GitHub API (`scripts/update_
 | ![merged](https://img.shields.io/badge/-merged-8250df?style=flat-square) | `cloud-custodian` | [#11186](https://github.com/cloud-custodian/cloud-custodian/pull/11186) aws - invoke-lambda - fix KeyError when a qualifier is specified | 2026-10-06 |
 | ![merged](https://img.shields.io/badge/-merged-8250df?style=flat-square) | `cloud-custodian` | [#11316](https://github.com/cloud-custodian/cloud-custodian/pull/11316) aws - dynamodb-table - add recovery-period to set-continuous-backup | 2026-11-06 |
 | ![merged](https://img.shields.io/badge/-merged-8250df?style=flat-square) | `cloud-custodian` | [#11315](https://github.com/cloud-custodian/cloud-custodian/pull/11315) aws - eks - add version-support filter | 2026-11-06 |
+| ![merged](https://img.shields.io/badge/-merged-8250df?style=flat-square) | `pulumi` | [#25711](https://github.com/pulumi/pulumi/pull/25711) Stop `pulumi install` reporting component providers as exited prematurely | 2026-11-14 |
 | ![open](https://img.shields.io/badge/-in%20review-1f883d?style=flat-square) | `cloud-custodian` | [#11049](https://github.com/cloud-custodian/cloud-custodian/pull/11049) aws - glacier - deprecate tagging on the retired vault tag API | 2026-08-24 |
 | ![open](https://img.shields.io/badge/-in%20review-1f883d?style=flat-square) | `checkov` | [#7719](https://github.com/bridgecrewio/checkov/pull/7719) Keep JSON output structure consistent when no reports are produced | 2026-10-04 |
 | ![open](https://img.shields.io/badge/-in%20review-1f883d?style=flat-square) | `checkov` | [#7718](https://github.com/bridgecrewio/checkov/pull/7718) Add missing GCP resources to the taggable list | 2026-10-04 |
 | ![open](https://img.shields.io/badge/-in%20review-1f883d?style=flat-square) | `cloud-custodian` | [#11340](https://github.com/cloud-custodian/cloud-custodian/pull/11340) tools/c7n-org - run - exit non-zero when a worker raises | 2026-11-14 |
-| ![open](https://img.shields.io/badge/-in%20review-1f883d?style=flat-square) | `pulumi` | [#25711](https://github.com/pulumi/pulumi/pull/25711) Stop `pulumi install` reporting component providers as exited prematurely | 2026-11-14 |
-| ![open](https://img.shields.io/badge/-in%20review-1f883d?style=flat-square) | `vscode-css-languageservice` | [#546](https://github.com/microsoft/vscode-css-languageservice/pull/546) Keep sibling combinators when a nested selector references `&` | 2026-11-14 |
 | ![draft](https://img.shields.io/badge/-draft-6e7781?style=flat-square) | `prowler` | [#12683](https://github.com/prowler-cloud/prowler/pull/12683) Add cloudwatch_bedrock_runtime_alarms_configured check | 2026-09-01 |
 | ![closed](https://img.shields.io/badge/-closed-cf222e?style=flat-square) | `cloud-custodian` | [#11048](https://github.com/cloud-custodian/cloud-custodian/pull/11048) aws - asg - fix tag action crash on value-spec tag values | 2026-08-24 |
+| ![closed](https://img.shields.io/badge/-closed-cf222e?style=flat-square) | `vscode-css-languageservice` | [#546](https://github.com/microsoft/vscode-css-languageservice/pull/546) Keep sibling combinators when a nested selector references `&` | 2026-11-14 |
 <!-- STATUS:END -->
 
 ---

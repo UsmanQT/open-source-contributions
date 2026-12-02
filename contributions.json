@@ -70,7 +70,7 @@
       "title": "Stop `pulumi install` reporting component providers as exited prematurely",
       "kind": "fix",
       "date": "2026-11-14",
-      "state": "open"
+      "state": "merged"
     },
     {
       "repo": "microsoft/vscode-css-languageservice",
@@ -78,7 +78,7 @@
       "title": "Keep sibling combinators when a nested selector references `&`",
       "kind": "fix",
       "date": "2026-11-14",
-      "state": "open"
+      "state": "closed"
     },
     {
       "repo": "bridgecrewio/checkov",
