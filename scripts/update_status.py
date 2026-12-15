@@ -57,9 +57,12 @@ def render(prs: list[dict]) -> str:
     ]
     for p in sorted(prs, key=lambda p: (ORDER[p["state"]], p["date"]), reverse=False):
         url = f"https://github.com/{p['repo']}/pull/{p['number']}"
+        via = ""
+        if p.get("landed_via") and p["state"] == "merged":
+            via = f" *(landed via [#{p['landed_via']}](https://github.com/{p['repo']}/pull/{p['landed_via']}))*"
         lines.append(
             f"| {BADGE[p['state']]} | `{p['repo'].split('/')[1]}` "
-            f"| [#{p['number']}]({url}) {p['title']} | {p['date']} |"
+            f"| [#{p['number']}]({url}) {p['title']}{via} | {p['date']} |"
         )
     lines.append(END)
     return "\n".join(lines)
@@ -69,6 +72,10 @@ def main() -> None:
     data = json.loads(DATA.read_text())
     for pr in data["pull_requests"]:
         pr["state"] = fetch_state(pr["repo"], pr["number"])
+        # A maintainer may close my PR and land its commits through their own
+        # combined PR; "landed_via" points at that PR so it counts as merged.
+        if pr["state"] == "closed" and pr.get("landed_via"):
+            pr["state"] = fetch_state(pr["repo"], pr["landed_via"])
     DATA.write_text(json.dumps(data, indent=2) + "\n")
 
     text = README.read_text()

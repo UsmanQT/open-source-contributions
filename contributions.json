@@ -78,7 +78,8 @@
       "title": "Keep sibling combinators when a nested selector references `&`",
       "kind": "fix",
       "date": "2026-11-14",
-      "state": "closed"
+      "state": "merged",
+      "landed_via": 577
     },
     {
       "repo": "bridgecrewio/checkov",
@@ -103,6 +104,78 @@
       "kind": "feature",
       "date": "2026-09-01",
       "state": "draft"
+    },
+    {
+      "repo": "moby/moby",
+      "number": 54324,
+      "title": "api: document PreviousSpec field of Service",
+      "kind": "docs",
+      "date": "2026-11-30",
+      "state": "merged"
+    },
+    {
+      "repo": "moby/moby",
+      "number": 54201,
+      "title": "integration-cli: migrate exec resize tests to integration",
+      "kind": "test",
+      "date": "2026-11-14",
+      "state": "open"
+    },
+    {
+      "repo": "microsoft/vscode-json-languageservice",
+      "number": 389,
+      "title": "Show number source text in document symbol details",
+      "kind": "fix",
+      "date": "2026-11-16",
+      "state": "merged"
+    },
+    {
+      "repo": "microsoft/vscode-html-languageservice",
+      "number": 270,
+      "title": "Decode character references in link targets",
+      "kind": "fix",
+      "date": "2026-11-15",
+      "state": "open"
+    },
+    {
+      "repo": "microsoft/vscode-css-languageservice",
+      "number": 580,
+      "title": "Report hex colors of invalid length with hexColorLength",
+      "kind": "fix",
+      "date": "2026-11-24",
+      "state": "open"
+    },
+    {
+      "repo": "microsoft/vscode-css-languageservice",
+      "number": 593,
+      "title": "Stop missing-colon recovery at the end of the rule",
+      "kind": "fix",
+      "date": "2026-12-05",
+      "state": "open"
+    },
+    {
+      "repo": "cloud-custodian/cloud-custodian",
+      "number": 11380,
+      "title": "tools/c7n-org - add --not-regions to skip regions",
+      "kind": "feature",
+      "date": "2026-11-25",
+      "state": "open"
+    },
+    {
+      "repo": "opencost/opencost",
+      "number": 4236,
+      "title": "Match EXPORT_CSV_LABELS_LIST names against sanitized label keys",
+      "kind": "fix",
+      "date": "2026-11-25",
+      "state": "open"
+    },
+    {
+      "repo": "opencost/opencost",
+      "number": 4246,
+      "title": "Bump klauspost/compress to v1.18.7 (CVE-2026-63209)",
+      "kind": "security",
+      "date": "2026-11-30",
+      "state": "open"
     }
   ]
 }
